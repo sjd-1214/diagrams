@@ -7,52 +7,52 @@
         <mxCell id="v1" value="IntelliSwarm Simulation System" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;align=center;verticalAlign=top;spacingTop=12;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="170" y="30" width="1400" height="980" as="geometry" />
         </mxCell>
-        <mxCell id="v2" value="UC-01&lt;br&gt;Manage Simulation" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v2" value="Manage Simulation" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="90" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v3" value="UC-02&lt;br&gt;Switch Airframe" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v3" value="Switch Airframe" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="202" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v4" value="UC-03&lt;br&gt;Spawn Swarm" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v4" value="Spawn Swarm" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="314" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v5" value="UC-04&lt;br&gt;Configure Attack" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v5" value="Configure Attack" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="426" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v6" value="UC-05&lt;br&gt;Launch n vs. m Duel" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v6" value="Launch n vs. m Duel" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="538" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v7" value="UC-06&lt;br&gt;Abort Mission" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v7" value="Abort Mission" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="650" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v8" value="UC-07&lt;br&gt;Set Weather" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v8" value="Set Weather" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="762" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v9" value="UC-10&lt;br&gt;Control Drone" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v9" value="Control Drone" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="874" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v10" value="UC-11&lt;br&gt;Record Telemetry" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v10" value="Record Telemetry" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="314" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v11" value="UC-08&lt;br&gt;Monitor Telemetry" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v11" value="Monitor Telemetry" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="90" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v12" value="UC-09&lt;br&gt;View Fused Tracks" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v12" value="View Fused Tracks" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="208" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v13" value="UC-12&lt;br&gt;Replay Episode" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v13" value="Replay Episode" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="326" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v14" value="UC-13&lt;br&gt;Query Telemetry" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v14" value="Query Telemetry" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="444" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v15" value="UC-15&lt;br&gt;Evaluate Defender" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v15" value="Evaluate Defender" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="562" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v16" value="UC-14&lt;br&gt;Run Batch Episodes" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v16" value="Run Batch Episodes" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="760" width="310" height="78" as="geometry" />
         </mxCell>
-        <mxCell id="v17" value="UC-16&lt;br&gt;Train RL Agent" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="v17" value="Train RL Agent" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1180" y="878" width="310" height="78" as="geometry" />
         </mxCell>
         <mxCell id="v18" value="Operator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=none;strokeColor=#000000;strokeWidth=2;fontFamily=Helvetica;fontColor=#000000;fontSize=20;fontStyle=1;" vertex="1" parent="1">
