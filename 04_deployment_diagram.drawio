@@ -1,0 +1,77 @@
+<mxfile host="65bd71144e">
+    <diagram name="Use Case Diagram: System Architecture &amp; Stakeholder Interactions" id="yHc_-E5KIfxNISrc30a3">
+        <mxGraphModel dx="1831" dy="1018" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-230" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=none;strokeColor=#000000;strokeWidth=2;align=left;spacingLeft=25;verticalAlign=top;spacingTop=15;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;«device»&lt;br&gt;&lt;b style=&quot;&quot;&gt;Simulation Host Machine&lt;/b&gt;&lt;br&gt;Ubuntu 22.04 LTS&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="850" width="1050" x="37" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-231" parent="1" style="shape=module;align=left;spacingLeft=35;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;spacingTop=10;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" value="&lt;font&gt;«executionEnvironment»&lt;br&gt;&lt;b&gt;Docker Container&lt;/b&gt;&lt;br&gt;ROS 2 Humble&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="511" width="970" x="80" y="129" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-232" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;Gazebo Harmonic&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="210" x="110" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-233" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;PX4 SITL (x4)&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="200" x="340" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-234" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;Micro XRCE-DDS&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="210" x="570" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-235" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;rosbridge server&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="216" x="810" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-236" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«component»&lt;br&gt;ROS 2 Swarm Stack, ThreatAssessment, MissionRules, AttackManager&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="682" x="110" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-237" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«component»&lt;br&gt;telemetry_logger&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="216" x="810" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-238" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;telemetry.db&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="90" width="370" x="656" y="483" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-239" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;Backend API Gateway&lt;br&gt;FastAPI&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="280" x="80" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-240" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;Frontend Server&lt;br&gt;Vite&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="260" x="400" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-241" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="«artifact»&lt;br&gt;&lt;b&gt;Telemetry Database File&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="350" x="700" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-242" edge="1" parent="1" source="Oh6sBllilBP3NYJp15pv-238" style="dashed=1;endArrow=none;strokeColor=#000000;strokeWidth=2;fontSize=18;fontFamily=Helvetica;fontColor=#000000;exitX=0.5;exitY=1;entryX=0.407;entryY=-0.002;labelBackgroundColor=none;align=left;labelPosition=right;spacingLeft=10;verticalAlign=bottom;fontStyle=1;spacingBottom=8;spacingRight=10;entryDx=0;entryDy=0;entryPerimeter=0;" target="Oh6sBllilBP3NYJp15pv-241" value="«bind mount volume»">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-243" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=none;strokeColor=#000000;strokeWidth=2;align=left;spacingLeft=25;verticalAlign=top;spacingTop=15;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" value="&lt;font&gt;«device»&lt;br&gt;&lt;b&gt;Developer Workstation&lt;/b&gt;&lt;br&gt;Client Machine&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="360" width="440" x="1308" y="13" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-244" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;Web Browser&lt;br&gt;GCS Web Client&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="90" width="380" x="1349" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-245" edge="1" parent="1" source="Oh6sBllilBP3NYJp15pv-243" style="endArrow=none;strokeColor=#000000;strokeWidth=2;fontSize=18;fontFamily=Helvetica;fontColor=#000000;exitX=-0.002;exitY=0.322;entryX=1;entryY=0.15;labelBackgroundColor=none;verticalAlign=bottom;spacingBottom=8;spacingLeft=10;spacingRight=10;fontStyle=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="Oh6sBllilBP3NYJp15pv-230" value="HTTP :5173">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-246" edge="1" parent="1" source="Oh6sBllilBP3NYJp15pv-243" style="endArrow=none;strokeColor=#000000;strokeWidth=2;fontSize=18;fontFamily=Helvetica;fontColor=#000000;exitX=-0.002;exitY=0.562;entryX=1;entryY=0.251;labelBackgroundColor=none;verticalAlign=bottom;spacingBottom=8;spacingLeft=10;spacingRight=10;fontStyle=1;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="Oh6sBllilBP3NYJp15pv-230" value="HTTP :8000">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-247" edge="1" parent="1" source="Oh6sBllilBP3NYJp15pv-243" style="endArrow=none;strokeColor=#000000;strokeWidth=2;fontSize=18;fontFamily=Helvetica;fontColor=#000000;exitX=0;exitY=0.75;entryX=0.998;entryY=0.332;labelBackgroundColor=none;verticalAlign=bottom;spacingBottom=8;spacingLeft=10;spacingRight=10;fontStyle=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="Oh6sBllilBP3NYJp15pv-230" value="WebSocket :9090">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-248" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=none;strokeColor=#000000;strokeWidth=2;align=left;spacingLeft=25;verticalAlign=top;spacingTop=15;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" value="«device»&lt;br&gt;&lt;b&gt;Cloud Server&lt;/b&gt;&lt;br&gt;Ubuntu Linux" vertex="1">
+                    <mxGeometry height="280" width="440" x="1316" y="550" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-249" parent="1" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;" value="&lt;font&gt;«artifact»&lt;br&gt;Headless Duel Runner&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="360" x="1356" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="Oh6sBllilBP3NYJp15pv-250" edge="1" parent="1" style="dashed=1;endArrow=open;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;exitX=1.005;exitY=0.813;entryX=0;entryY=0.5;labelBackgroundColor=none;verticalAlign=bottom;spacingBottom=8;spacingLeft=10;spacingRight=10;fontStyle=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="Docker / CI-CD">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="1092.2499999999995" y="691.0499999999997" as="sourcePoint"/>
+                        <mxPoint x="1316" y="690" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

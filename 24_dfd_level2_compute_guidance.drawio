@@ -1,0 +1,67 @@
+<mxfile host="65bd71144e">
+    <diagram name="Level 2 Data Flow Diagram (P3 Compute Guidance)" id="dfd2p3">
+        <mxGraphModel dx="1669" dy="558" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1960" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Y_P2" value="&lt;font&gt;P2: Fuse Sensor Data&lt;/font&gt;" style="shape=rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="-74" y="384" width="280" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="Y_GZ" value="Gazebo Physics" style="shape=rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="1047" y="960" width="280" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="Y_P4" value="P4: Log Flight Metrics" style="shape=rect;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="1624" y="725" width="280" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="D3" value="&lt;font&gt;D3: Defended Asset Geometry&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+                    <mxGeometry x="1012" y="185" width="320" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="P31" value="&lt;font&gt;3.1 Rank Threats&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="180" width="290" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="P32" value="&lt;font&gt;3.2 Assign Defender to Attacker&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="482" width="290" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="P33" value="&lt;font&gt;3.3 Solve Defender Lead Collision Intercept&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+                    <mxGeometry x="1042" y="477" width="290" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="P34" value="&lt;font&gt;3.4 Compute Attacker Field and Evasion&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="710" width="290" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="P35" value="3.5 Publish Trajectory Setpoints" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;align=center;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+                    <mxGeometry x="1042" y="710" width="290" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="d1" value="Estimated Tracks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" parent="1" source="Y_P2" target="P31" edge="1">
+                    <mxGeometry x="-0.2" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="d2" value="Estimated Tracks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" parent="1" source="Y_P2" target="P32" edge="1">
+                    <mxGeometry x="-0.2" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" value="Asset Position" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" parent="1" source="D3" target="P31" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" value="Ranked Threats" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="P31" target="P32" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" value="Defender Assignment" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="P32" target="P33" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" value="Attacker Objective" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="P32" target="P34" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" value="Defender Velocity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="P33" target="P35" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" value="Attacker Velocity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="P34" target="P35" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" value="Trajectory Setpoints" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="P35" target="Y_GZ" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" value="Commanded Actions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;strokeWidth=2;endArrow=block;endFill=1;fontSize=18;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="P35" target="Y_P4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
